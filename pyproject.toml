@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breeze-tts-mlx-fast"
+version = "0.1.0"
+description = "Stream Breeze TTS 2 with per-frame depth caching and batched guidance on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mlx-audio==0.5.3", "mlx==0.32.2", "numpy>=1.26"]
+
+[tool.setuptools]
+packages = ["breeze_tts_mlx_fast"]
+license-files = ["LICENSE", "MLX-AUDIO-LICENSE"]
